@@ -12,6 +12,17 @@ Including the RootShell library into your project so that you can utilize it is 
   4. Navigate to "Order and Export" make sure the box is ticked next to the library, and move it to the top of the list.
   5. Finish up by choosing "ok"
 
+
+# Including the Library in Android Studio
+
+  1. In Android Studio, right click your project, navigate to "Open Module Settings", then to "libraries"
+  2. Click the "+" button and select "java"
+  3. Navigate to the RootShell.jar file you download and choose it.
+  4. Navigate to "Modules", select your projects module and then choose the tab "Dependencies"
+  5. Ensure that the library you just added is visible under dependencies.
+      A. If not visible, click the "+" button, choose "libraries", and select the library you just added
+  6. Finish up by choosing "ok"
+
 That's all there is to it! The library should now be ready for use in your Android project. Now that you have the library included into your Android project all you need to do is import it into the desired java file. You can do this by putting `import com.stericson.RootShell.*`  OR `import com.stericson.RootShell.RootShell` at the top of your java file, right under the package name for your Android app.
 
 # Setting Debug Mode
