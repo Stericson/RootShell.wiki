@@ -103,9 +103,12 @@ If you need to log the output from the commands or know when your command finish
 Command command = new Command(0, "echo this is a command", "echo this is another command")
 {
 	@Override
-	public void output(int id, String line)
+	public void commandOutput(int id, String line)
 	{
             (Do something with the output here)
+
+            //MUST call the super method when overriding!
+            super.commandOutput(id, line);
 	}
 
         @Override
