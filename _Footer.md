@@ -1,0 +1,1 @@
+java -cp <path to RootShell.jar> com.stericson.RootShell.containers.RootClass# 
